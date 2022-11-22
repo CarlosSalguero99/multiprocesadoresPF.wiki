@@ -38,6 +38,15 @@ Para la sección de códigos se harán diversas pruebas con diferentes códigos 
 
 ### Comparación de Actividad 1.3
 En este código lo que hacemos es generar "múltiples acciones" con el fin de saber que thread fue el que nos respondió primero y en que orden fueron tomados. Se utilizaron 18 threads para realizar estas operaciones.
+[![Captura-de-pantalla-28.png](https://i.postimg.cc/HknDwRWf/Captura-de-pantalla-28.png)](https://postimg.cc/2VsKmHZw)
+> * Tiempo de ejecución en LapTop:    0.002000
+> * Tiempo de ejecución en servidor:  0.000344
+[![Captura-de-pantalla-29.png](https://i.postimg.cc/VkhyDgd5/Captura-de-pantalla-29.png)](https://postimg.cc/v45SmW7d)
+> * Tiempo de ejecución en LapTop:    0.004944
+> * Tiempo de ejecución en servidor:  0.000583
+[![Captura-de-pantalla-30.png](https://i.postimg.cc/fbSGFd9C/Captura-de-pantalla-30.png)](https://postimg.cc/VS1Z0d40)
+> * Tiempo de ejecución en LapTop:    0.006786
+> * Tiempo de ejecución en servidor:  0.000650
 [![Captura-de-pantalla-23.png](https://i.postimg.cc/TYtSvN1d/Captura-de-pantalla-23.png)](https://postimg.cc/F7JGjZ08)
 > * Tiempo de ejecución en LapTop:    0.004171
 > * Tiempo de ejecución en servidor:  0.001198
