@@ -51,7 +51,7 @@ En este código lo que se busca es que por medio de la formula de euler calcular
 ### Comparación de Actividad 1.5
 Para este código realizaremos dos actividades un programa se encargara de realizar los procesos utilizando la memoria RAM y otro utilizara el disco duro. Cada programa utilizará 6 threads para hacer los procesos y un valor de 10000000 para calcular los valores de euler. Cada programa guardará los valores para poder observar que tan preciso son los resultados.
 
-###RAM
+### RAM
 [![Captura-de-pantalla-25.png](https://i.postimg.cc/RV28Xs0N/Captura-de-pantalla-25.png)](https://postimg.cc/QHk0Mq13)
 > * Tiempo de ejecución en LapTop:    0.003639
 > * Tiempo de ejecución en servidor:  0.013663
