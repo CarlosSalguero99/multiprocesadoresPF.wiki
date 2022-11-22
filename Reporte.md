@@ -57,11 +57,13 @@ threads para cada prueba.
 [![Captura-de-pantalla-24.png](https://i.postimg.cc/VkjCbpt1/Captura-de-pantalla-24.png)](https://postimg.cc/sMgXknK0)
 > * Tiempo de ejecución en LapTop:    2.001725
 > * Tiempo de ejecución en servidor:  8.456709
+
 [![Captura.png](https://i.postimg.cc/hvNx2HWp/Captura.png)](https://postimg.cc/p5YpTcdF)
 [![c.png](https://i.postimg.cc/FzY3ghqY/c.png)](https://postimg.cc/BPGjJfJ3)
 
 ### Comparación de Actividad 1.5
-Para este código realizaremos dos actividades un programa se encargara de realizar los procesos utilizando la memoria RAM y otro utilizara el disco duro. Cada programa utilizará 6 threads para hacer los procesos y un valor de 10000000 para calcular los valores de euler. Cada programa guardará los valores para poder observar que tan preciso son los resultados.
+Para este código realizaremos dos actividades un programa se encargara de realizar los procesos utilizando la memoria RAM y otro utilizara el disco duro. Cada programa utilizará 6 threads para hacer los procesos y un valor de 10000000 para calcular los valores de euler. Cada programa guardará los valores para poder observar que tan preciso son los resultados. Y  finalmente, revisaremos varias operaciones matemáticas (como la exponencial, potencia, 
+trigonométricas,  etcétera)  para  corroborar  cual  es  más  lenta  en  comparación  a  la  suma  y mostraremos los resultados en una tabla con un número de pasos de 120000. 
 
 ### RAM
 [![Captura-de-pantalla-25.png](https://i.postimg.cc/RV28Xs0N/Captura-de-pantalla-25.png)](https://postimg.cc/QHk0Mq13)
@@ -72,16 +74,33 @@ Para este código realizaremos dos actividades un programa se encargara de reali
 > * Tiempo de ejecución en LapTop:     7.701824
 > * Tiempo de ejecución en servidor:  30.972593
 
+### Math
+[![Captura-de-pantalla-32.png](https://i.postimg.cc/nLd6Cktn/Captura-de-pantalla-32.png)](https://postimg.cc/rdrhH5mH)
+> * Tiempo de ejecución en LapTop:     0.002435
+> * Tiempo de ejecución en servidor:   0.002941
+
 ### Comparación de Actividad 2.1
-En este programa realizara la conversión a escala de grises utilizando threads para una mayor rapidez. Para realizar esto tendremos que utilizar una imagen en formato ".bmp". Lo que tendremos como salida es una imagen a escala de grises y el tamaño de la imagen en pixeles.
+En este programa realizara la conversión a escala de grises utilizando threads para una mayor rapidez. Para realizar esto tendremos que utilizar una imagen en formato ".bmp". Lo que tendremos como salida es una imagen a escala de grises y el tamaño de la imagen en pixeles. El programa deberá invertir 
+la  imagen  de  forma  horizontal  y  de  manera  vertical en tamaño “normal” (700x700 pixeles) y una imagen de “gran formato” (2,000 pixeles de ancho o alto). 
+#### Imagen normal
 [![Captura-de-pantalla-26.png](https://i.postimg.cc/L64fG2nW/Captura-de-pantalla-26.png)](https://postimg.cc/Lh7n1dkk)
 > * Tiempo de ejecución en LapTop:    0.013619
 > * Tiempo de ejecución en servidor:  0.003784
 
+#### Imagen grande
+[![Captura-de-pantalla-33.png](https://i.postimg.cc/Pxj2fvCd/Captura-de-pantalla-33.png)](https://postimg.cc/VSKjD69h)
+> * Tiempo de ejecución en LapTop:    0.003926
+> * Tiempo de ejecución en servidor:  0.000719
+
 #### Imagen utilizada
 [![imag.png](https://i.postimg.cc/rp1gS4gH/imag.png)](https://postimg.cc/Jyhb8Gf3)
 #### Imagen transformada
-[![img2-dd.png](https://i.postimg.cc/76q9XLWZ/img2-dd.png)](https://postimg.cc/NyPRjQt3)
+[![img2-dd.png](https://i.postimg.cc/pLdd7skH/img2-dd.png)](https://postimg.cc/mt0R1N0X)
+
+#### Imagen utilizada
+[![ima2.webp](https://i.postimg.cc/kGXr4p2M/ima2.webp)](https://postimg.cc/vgj22X7C)
+#### Imagen transformada
+[![ima2-rh.png](https://i.postimg.cc/HkfC2zh3/ima2-rh.png)](https://postimg.cc/w1cPxXHs)
 
 ### Comparación de Actividad 2.2 (blurring)
 En este último código lo que realizaremos es un efecto de desvanecido en la imagen o bluring. Para esto necesitamos lo mismo que el programa anterior, una imagen en formato ".bmp" y un tamaño de aproximadamente 600x600 pixeles. Una vez teniendo esto realizaremos el mismo proceso pero con un bluring más intenso para que al final hagamos un gif(se anexará a la carpeta donde se encuentran los códigos) el cual se mostrara la imagen que se le va aplicando el efecto de bluring. Lo que tenemos de salida es la imagen a escala de grises y con el efecto aplicado y el tamaño de la imagen en pixeles.
