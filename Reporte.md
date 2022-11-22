@@ -6,6 +6,11 @@ A continuación se mostraran los pasos para crear nuestro servidor.
 Google Cloud - Google Cloud Storage     
 https://cloud.google.com/google/cloudstorage
 
+### Datos de la Laptop
+Procesador: 11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz   2.30 GHz  
+RAM:  8.00 GB (7.77 GB utilizable)   
+ROM:  1.00 TB y 250 GB en disco sólido. 
+
 ### Configuración
 Sistema operativo: Ubuntu 18.04   
 Servidor: América del Norte    
