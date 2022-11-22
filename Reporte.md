@@ -1,5 +1,7 @@
 ## Introducción
-En este repositorio se pondrán a prueba diversos códigos con el propósito de hacer una comparación de tiempos de ejecución en nuestro equipo de computo y un servidor en la nube. Como ya se había mencionado previamente el servidor escogido es el servidor de Google el cual mostraremos como se configurara para futuros trabajos. Hay que destacar que con las características que se mencionará tuvo un costo de $55.00 pesos aproximadamente no obstante Google nos otorga $300.00 pesos para hacer varios servidores. El costo dependerá de las características que le otorguemos como la RAM, almacenamiento, Sistema Operativo entre otras cosas.
+> > En este repositorio se pondrán a prueba diversos códigos con el propósito de hacer una comparación de tiempos de ejecución en nuestro equipo de computo y un servidor en la nube. Como ya se había mencionado previamente el servidor escogido es el servidor de Google el cual mostraremos como se configurara para futuros trabajos. Hay que destacar que con las características que se mencionará tuvo un costo de 5.00 pesos aproximadamente no obstante Google nos otorga 00.00 pesos para hacer varios servidores. El costo dependerá de las características que le otorguemos como la RAM, almacenamiento, Sistema Operativo entre otras cosas.
+***
+
 
 ## Pasos para crear un servidor en la nube
 A continuación se mostraran los pasos para crear nuestro servidor.    
@@ -80,3 +82,6 @@ En este último código lo que realizaremos es un efecto de desvanecido en la im
 
 ## Conclusiones
 Como se puede observar, en algunos de los códigos la diferencia es significativa. En algunos casos los tiempos de ejecución del equipo de computo es menor a del servidor. Esto probablemente se deba a que había más aplicaciones ejecutándose al momento de correr los programas. Así mismo, podemos observar que en la mayoría los códigos corridos en la LapTop tiene una mejor respuesta, esto es lo esperado ya que al ser la nube un servicio y el trafico de datos es mayor. Además agregamos que el servicio de Google es una buena opción para tener un servidor en la nube.
+***
+
+***
