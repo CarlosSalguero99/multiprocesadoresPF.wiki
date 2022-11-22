@@ -37,7 +37,7 @@ https://cloud.google.com/google/cloudstorage
 Para la sección de códigos se harán diversas pruebas con diferentes códigos para tomar el tiempo de ejecución de este. Todos los códigos se anexarán en una carpeta.
 
 ### Comparación de Actividad 1.3
-En este código lo que hacemos es generar "múltiples acciones" con el fin de saber que thread fue el que nos respondió primero y en que orden fueron tomados. Se utilizaron 18 threads para realizar estas operaciones.
+En este código lo que hacemos es generar "múltiples acciones" con el fin de saber que thread fue el que nos respondió primero y en que orden fueron tomados. Se utilizaron 3, 6, 9, 18 threads para realizar estas operaciones.
 [![Captura-de-pantalla-28.png](https://i.postimg.cc/HknDwRWf/Captura-de-pantalla-28.png)](https://postimg.cc/2VsKmHZw)
 > * Tiempo de ejecución en LapTop:    0.002000
 > * Tiempo de ejecución en servidor:  0.000344
@@ -52,10 +52,13 @@ En este código lo que hacemos es generar "múltiples acciones" con el fin de sa
 > * Tiempo de ejecución en servidor:  0.001198
 
 ### Comparación de Actividad 1.4
-En este código lo que se busca es que por medio de la formula de euler calcular el valor de PI sin la necesidad de utilizar la librería de Math y así mismo saber cuando tiempo ha tardado en hacer el proceso del calculo. Para este caso el valor de PI depende de los Threads, a mayor número mayor precisión.
+Determina  el  número  de  theards  óptimo  para  el  cálculo  de  la  solución  con  el  mayor número de puntos que permita la arquitectura de nuestro procesador. Se mostrará una gráfica para que se puedan visualizar cómo se determino el resultado y la selección de número de 
+threads para cada prueba. 
 [![Captura-de-pantalla-24.png](https://i.postimg.cc/VkjCbpt1/Captura-de-pantalla-24.png)](https://postimg.cc/sMgXknK0)
 > * Tiempo de ejecución en LapTop:    2.001725
 > * Tiempo de ejecución en servidor:  8.456709
+[![Captura.png](https://i.postimg.cc/hvNx2HWp/Captura.png)](https://postimg.cc/p5YpTcdF)
+[![c.png](https://i.postimg.cc/FzY3ghqY/c.png)](https://postimg.cc/BPGjJfJ3)
 
 ### Comparación de Actividad 1.5
 Para este código realizaremos dos actividades un programa se encargara de realizar los procesos utilizando la memoria RAM y otro utilizara el disco duro. Cada programa utilizará 6 threads para hacer los procesos y un valor de 10000000 para calcular los valores de euler. Cada programa guardará los valores para poder observar que tan preciso son los resultados.
