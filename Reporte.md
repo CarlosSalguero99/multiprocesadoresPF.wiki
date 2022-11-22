@@ -2,13 +2,14 @@
 En este repositorio se pondrán a prueba diversos códigos con el proposito de hacer una comparación de tiempos de ejecución en nuestro equipo de computo y un servidor en la nube. Como ya se había mencionado previamente el servidor escogido es el servidor de Google el cual mostraremos como se configurara para futuros trabajos. Hay que destacar que con las caracteristicas que se mencionará tuvo un costo de $55.00 pesos aproximadamente no obstante Google nos otorga $300.00 pesos para hacer varios servidores. El costo dependera de las caracteristicas que le otorguemos como la RAM, almacenamiento, Sistema Operativo entre otras cosas.
 
 ## Pasos para crear un servidor en la nube
-A continuación se mostraran los pasos para crear nuestro servidor.
-Google Cloud - Google Cloud Storage
+A continuación se mostraran los pasos para crear nuestro servidor.    
+Google Cloud - Google Cloud Storage     
 https://cloud.google.com/google/cloudstorage
-Configuración
-Sistema operativo: Ubuntu 18.04
-Servidor: America del Norte
-RAM:  8 GB
+
+### Configuración
+Sistema operativo: Ubuntu 18.04   
+Servidor: America del Norte    
+RAM:  8 GB     
 ROM: 15 GB
 
 [![Captura-de-pantalla-11.png](https://i.postimg.cc/1zVZywq8/Captura-de-pantalla-11.png)](https://postimg.cc/QBDzbBSD)
@@ -30,38 +31,33 @@ Para la sección de códigos se harán diversas pruebas con diferentes códigos 
 ### Comparacion de Actividad 1.3
 En este código lo que hacemos es generar "multiples acciones" con el fin de saber que thread fue el que nos respondio primero y en que orden fueron tomados. Se utilizaron 18 threads para realizar esats opereciones.
 [![Captura-de-pantalla-23.png](https://i.postimg.cc/TYtSvN1d/Captura-de-pantalla-23.png)](https://postimg.cc/F7JGjZ08)
-Tiempo de ejecución en LapTop:    0.004171
-
-Tiempo de ejecución en servidor:  0.001198
+* Tiempo de ejecución en LapTop:    0.004171
+* Tiempo de ejecución en servidor:  0.001198
 
 ### Comparacion de Actividad 1.4
 En este código lo que se busca es que por medio de la formula de euler calcular el valor de PI sin la necesidad de utilizar la libreria de Math y así mismo saber cuando tiempo ha tardado en hacer el proceso del calculo. Para este caso el valor de PI deoende de los Threads, a mayor número mayor presición.
 [![Captura-de-pantalla-24.png](https://i.postimg.cc/VkjCbpt1/Captura-de-pantalla-24.png)](https://postimg.cc/sMgXknK0)
-Tiempo de ejecución en LapTop:    2.001725
-
-Tiempo de ejecución en servidor:  8.456709
+* Tiempo de ejecución en LapTop:    2.001725
+* Tiempo de ejecución en servidor:  8.456709
 
 ### Comparacion de Actividad 1.5
 Para este código realizaremos dos actividades un programa se encargara de realizar los procesos utilizando la memoria RAM y otro utilizara el disco duro. Cada programa utilizará 6 threads para hacer los procesos y un valor de 10000000 para calcular los valores de euler. Cada programa guardará los valores para poder ibservar que tan preciso son los resutlados.
 
 ###RAM
 [![Captura-de-pantalla-25.png](https://i.postimg.cc/RV28Xs0N/Captura-de-pantalla-25.png)](https://postimg.cc/QHk0Mq13)
-Tiempo de ejecución en LapTop:    0.003639
-
-Tiempo de ejecución en servidor:  0.013663
+* Tiempo de ejecución en LapTop:    0.003639
+* Tiempo de ejecución en servidor:  0.013663
 ### Disco Duro
 [![Captura-de-pantalla-26.png](https://i.postimg.cc/L64fG2nW/Captura-de-pantalla-26.png)](https://postimg.cc/Lh7n1dkk)
-Tiempo de ejecución en LapTop:     7.701824
-
-Tiempo de ejecución en servidor:  30.972593
+* Tiempo de ejecución en LapTop:     7.701824
+* Tiempo de ejecución en servidor:  30.972593
 
 ### Comparacion de Actividad 2.1
 En este programaP
 ara este código tomaremos una imagen en formato ".bmp" y lo que realizara sera hacer el cambio a escala de grises de esta imagen.
 [![Captura-de-pantalla-26.png](https://i.postimg.cc/L64fG2nW/Captura-de-pantalla-26.png)](https://postimg.cc/Lh7n1dkk)
-Tiempo de ejecución en LapTop:    0.013619
-
-Tiempo de ejecución en servidor:  0.003784
+* Tiempo de ejecución en LapTop:    0.013619
+* Tiempo de ejecución en servidor:  0.003784
 
 ### Imagen
 [![imag.png](https://i.postimg.cc/rp1gS4gH/imag.png)](https://postimg.cc/Jyhb8Gf3)
@@ -70,9 +66,8 @@ Tiempo de ejecución en servidor:  0.003784
 ### Comparacion de Actividad 2.2 (blurring)
 Para este código realiza algo similar al anterior solo que este se encargará de hacer un bluring(haecrla borrosa) a la imagen u cambiar la orientacion de la imagen.
 [![Captura-de-pantalla-27.png](https://i.postimg.cc/7606Pg1K/Captura-de-pantalla-27.png)](https://postimg.cc/mzZR8159)
-Tiempo de ejecución en LapTop:    0.122460
-
-Tiempo de ejecución en servidor:  0.087720
+* Tiempo de ejecución en LapTop:    0.122460
+* Tiempo de ejecución en servidor:  0.087720
 ## Imagen
 [![ima.png](https://i.postimg.cc/zf37Qfwz/ima.png)](https://postimg.cc/R35w64by)
 [![gtr35-HD-bmp-out-9x9.png](https://i.postimg.cc/fR855d9q/gtr35-HD-bmp-out-9x9.png)](https://postimg.cc/0zJpybZ7)
