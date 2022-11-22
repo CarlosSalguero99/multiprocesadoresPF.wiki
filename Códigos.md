@@ -78,7 +78,4 @@ En este último código lo que realizaremos es un efecto de desvanecido en la im
 #### Imagen transformada
 [![gtr35-HD-bmp-out-9x9.png](https://i.postimg.cc/fR855d9q/gtr35-HD-bmp-out-9x9.png)](https://postimg.cc/0zJpybZ7)
 
-| Actividad  | Lap Top  | Servidor en la nuebe | Jorge |Servidor en la nuebe Jorge |
-| ------------- | ------------- | ------------- |
-| 0.002000 |  ------------- | ------------- ||
-| Content Cell  | Content Cell  | ------------- |
+[![Imagen-de-Whats-App-2022-11-22-a-las-12-17-16.jpg](https://i.postimg.cc/0ygx6kmX/Imagen-de-Whats-App-2022-11-22-a-las-12-17-16.jpg)](https://postimg.cc/bsR4Wjm1)
