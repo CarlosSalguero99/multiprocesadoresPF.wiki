@@ -1,5 +1,5 @@
 ## Introducción
-En este repositorio se pondrán a prueba diversos códigos con el propósito de hacer una comparación de tiempos de ejecución en nuestro equipo de computo y un servidor en la nube. Como ya se había mencionado previamente el servidor escogido es el servidor de Google el cual mostraremos como se configurara para futuros trabajos. Hay que destacar que con las características que se mencionará tuvo un costo de 5.00 pesos aproximadamente no obstante Google nos otorga 00.00 pesos para hacer varios servidores. El costo dependerá de las características que le otorguemos como la RAM, almacenamiento, Sistema Operativo entre otras cosas.
+En este repositorio se pondrán a prueba diversos códigos con el propósito de hacer una comparación de tiempos de ejecución en nuestro equipo de computo y un servidor en la nube. Como ya se había mencionado previamente el servidor escogido es el servidor de Google el cual mostraremos como se configurara para futuros trabajos. Hay que destacar que con las características que se mencionará tuvo un costo de $55.00 pesos aproximadamente no obstante Google nos otorga $300.00 pesos para hacer varios servidores. El costo dependerá de las características que le otorguemos como la RAM, almacenamiento, Sistema Operativo entre otras cosas.
 ***
 
 ## Pasos para crear un servidor en la nube
